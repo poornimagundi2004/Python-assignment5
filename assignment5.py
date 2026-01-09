@@ -1,0 +1,13 @@
+name=input("enter your name")
+age=input("enter your age")
+mark1=input("enter marks of subject 1")
+mark2=input("enter marks of subject 2")
+mark3=input("enter marks of subject 3")
+age=int(age)
+mark1=int(mark1)
+mark2=int(mark2)
+mark3=int(mark3)
+aveargemarks=mark1+mark2+mark3/3
+print("Name:",name)
+print("Age:",age)
+print("average marks",aveargemarks)
